@@ -1,0 +1,33 @@
+GIPHY tags for the Jester Does Comedy dap GIF
+Local metadata draft only. Do not upload from this folder.
+
+Tags (11), exact list as requested:
+homie
+dap
+8.5
+i gotchu
+i got you
+friend
+cacherefresh
+justo
+robcoffman
+rob for prez
+rob for president
+
+GIPHY tag rules checked Thursday Dec 3, 2026 (America/New_York). Sources:
+- How to Tag Your Content: https://support.giphy.com/hc/en-us/articles/360026405951-How-to-Tag-Your-Content
+- How to Upload: https://support.giphy.com/hc/en-us/articles/360019977552-How-to-Upload
+- Your GIPHY Account Has Been Flagged (tagging best practices): https://support.giphy.com/hc/en-us/articles/360019670992-Your-GIPHY-Account-Has-Been-Flagged
+- Content Tagging Guidelines: https://support.giphy.com/hc/en-us/articles/4405176151834-Content-Tagging-Guidelines
+
+Rules that apply here:
+- Hard cap: entering more than 20 tags returns an error. This list has 11, so it is under the cap.
+- Recommended: about 5 to 10 tags; GIPHY says more than that can hurt search rankings. 11 is just over that recommendation.
+- Multi-word tags are allowed. GIPHY says to use spaces between words as you would when searching. "i got you", "rob for prez", and "rob for president" are fine on that point.
+- Tags should not contain a hashtag or punctuation of any kind.
+
+Flags:
+- 8.5: may not be allowed as written, because it contains a period and GIPHY says tags should not contain punctuation of any kind. Alternatives if the upload form rejects it: "85" or "eight five". Kept as requested.
+- "rob for prez" and "rob for president": allowed as multi-word tags, but they do not describe what is in this clip. GIPHY requires tags to stay relevant and treats inaccurate or off-topic tags as spam, which can hurt rankings or get a channel flagged. These are the main relevance risk. Kept as requested.
+- justo: included as requested (also used in the on-GIF credit "@justodoescomedy"). I could not independently confirm an on-screen name from the frames alone.
+- robcoffman: allowed as a brand/creator name tag per GIPHY's own tagging tips. Rob is not on camera in this clip.
